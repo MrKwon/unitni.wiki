@@ -6,9 +6,9 @@ Frontend is composed of three parts (can be changed) :
 
 ### 1. [Intro Part](https://github.com/MrKwon/tdip/wiki/1.-Intro-Part-Structure) - From the point of starting application to MainView 
 
-* IndexView - Viewing logo for 1500ms<br>
+* [IndexView](https://github.com/MrKwon/tdip/wiki/1.1.-IndexView) - Viewing logo for 1500ms<br>
 
-* SignView - Selecting signin type<br>
+* [SignView](https://github.com/MrKwon/tdip/wiki/1.2.-SignView) - Selecting signin type<br>
 
 * SigninView - tdip id is selected from SignView<br>
 
