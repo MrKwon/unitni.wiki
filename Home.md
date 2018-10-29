@@ -10,7 +10,7 @@ Frontend is composed of three parts (can be changed) :
 
 * [SignView](https://github.com/MrKwon/tdip/wiki/1.2.-SignView) - Selecting signin type<br>
 
-* SigninView - tdip id is selected from SignView<br>
+* [SigninView](https://github.com/MrKwon/tdip/wiki/1.3.-SigninView) - tdip id is selected from SignView<br>
 
 * SignupView - Sign up is selected from SigninView<br>
 
