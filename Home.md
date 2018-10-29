@@ -4,7 +4,7 @@ Welcome to the tdip wiki!
 
 Frontend is composed of three parts (can be changed) :
 
-### 1. Intro Part - to the point of starting application from MainView 
+### 1. Intro Part - From the point of starting application to MainView 
 
 * IndexView - Viewing logo for 1500ms<br>
 
@@ -17,5 +17,5 @@ Frontend is composed of three parts (can be changed) :
 * AddInfoView - Second step to register
 * MainView - Containing application main content
 
-### 2. Main
-### 3. Etc
+### 2. Main Part
+### 3. Etc Part
