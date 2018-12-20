@@ -1,10 +1,10 @@
-## 띱! - CEOS 프로젝트
+## UNITNI! - CEOS 프로젝트
 
 * 기획자 : 정진욱, 김수현
 * 개발자 : 권민철
 * 디자이너 : 손소희
 
-<img src="https://github.com/MrKwon/unitni/blob/master/img/logo/logo_background_transparent.png" width="40%">
+<img src="https://github.com/MrKwon/unitni/blob/master/img/logo/icon_pink.png" width="40%">
 
 
 ## Frontend
