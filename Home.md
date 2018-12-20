@@ -4,7 +4,7 @@
 * 개발자 : 권민철
 * 디자이너 : 손소희
 
-<img src="https://github.com/MrKwon/unitni/blob/master/img/logo/icon_pink.png" width="40%">
+<img src="https://github.com/MrKwon/unitni/blob/master/img/logo/icon_png.png" width="40%">
 
 
 ## Frontend
