@@ -1,3 +1,5 @@
+1. Departs Table Insert 목록
+
 ```
 INSERT INTO `unitni`.`Departs` (`id`, `university`, `college`, `departs`) VALUES ('1', '홍익대학교', '공과', '도시공학');
 INSERT INTO `unitni`.`Departs` (`id`, `university`, `college`, `departs`) VALUES ('2', '홍익대학교', '공과', '토목공학');
