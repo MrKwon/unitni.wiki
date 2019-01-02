@@ -1,6 +1,6 @@
 [여기](https://nesoy.github.io/articles/2017-05/mysql-UTF8)
 
-
+## MySQL 세팅
 etc/mysql/my.cnf 에 <br>
 ```
 [client]
