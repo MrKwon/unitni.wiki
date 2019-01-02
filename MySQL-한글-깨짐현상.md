@@ -23,3 +23,10 @@ character-set-server = utf8
 ALTER DATABASE [DB명] DEFAULT CHARACTER SET utf8;
 ```
 로 직접 바꿔줘야 한다.
+
+## Sequelize 에서 Charset 지정
+```
+    charset: 'utf8',
+    collate: 'utf8_general_ci'
+```
+ 모델 정의에 위와 같은 property를 추가하면 된다.
